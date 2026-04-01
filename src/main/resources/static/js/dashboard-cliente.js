@@ -18,7 +18,7 @@ document.addEventListener("DOMContentLoaded", () => {
         navLinks.innerHTML = `
             <li class="nav-item"><a class="nav-link text-light" href="/">Inicio</a></li>
             <li class="nav-item"><a class="nav-link text-light" href="/dashboard-cliente/productos">Nuestros productos</a></li>
-            <li class="nav-item"><a class="nav-link text-light" href="/dashboard-cliente/reservas">Reservar atención</a></li>
+            <li class="nav-item"><a class="nav-link text-light" href="">Reservar atención</a></li>
             <li class="nav-item"><a class="nav-link text-light" href="/dashboard-cliente/carrito">Carrito</a></li>
             <li class="nav-item ms-2"><a href="/login" class="btn btn-outline-light btn-sm">Iniciar sesión</a></li>
             <li class="nav-item ms-2"><a href="/register" class="btn btn-danger btn-sm">Registrarse</a></li>
@@ -31,7 +31,7 @@ document.addEventListener("DOMContentLoaded", () => {
     navLinks.innerHTML = `
         <li class="nav-item"><a class="nav-link text-light" href="/">Inicio</a></li>
         <li class="nav-item"><a class="nav-link text-light" href="/dashboard-cliente/productos">Nuestros productos</a></li>
-        <li class="nav-item"><a class="nav-link text-light" href="/dashboard-cliente/reservas">Reservar atención</a></li>
+        <li class="nav-item"><a class="nav-link text-light" href="">Reservar atención</a></li>
         <li class="nav-item"><a class="nav-link text-light" href="/dashboard-cliente/carrito">Carrito</a></li>
         <li class="nav-item dropdown ms-3">
             <a class="nav-link dropdown-toggle text-light d-flex align-items-center" href="#" id="userMenu" role="button" data-bs-toggle="dropdown" aria-expanded="false">
